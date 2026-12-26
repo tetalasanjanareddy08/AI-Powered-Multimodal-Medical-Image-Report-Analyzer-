@@ -1,0 +1,27 @@
+========================================================================
+            DE-IDENTIFIED DERMATOPATHOLOGY & LAB RECORD
+========================================================================
+Patient ID : PT-SKN-4519             Age / Sex : 38 / Female
+Department : Dermatology & Cutaneous Oncology
+Chief Complaint: Irregular dark mole on upper back enlarging over 3 months
+Vitals     : BP 118/76 mmHg | HR 72 bpm | Temp 36.6 C | SpO2 99%
+------------------------------------------------------------------------
+DERMOSCOPIC CLINICAL OBSERVATIONS:
+  - Location : Left subscapular upper back
+  - Asymmetry: High (biaxial asymmetry)
+  - Border   : Irregular, scalloped and notched margins
+  - Color    : Multi-pigmented (tan, dark brown, black, slate-gray)
+  - Diameter : 7.2 mm major axis; recent evolution documented
+
+BASELINE LABORATORY PANEL:
+  WBC                         : 5.9    x10^3/uL   [Ref: 4.0 - 11.0]  NORMAL
+  Hemoglobin                  : 13.4   g/dL       [Ref: 12.0 - 15.5] NORMAL
+  Platelets                   : 240    x10^3/uL   [Ref: 150 - 450]   NORMAL
+  Fasting Glucose             : 88     mg/dL      [Ref: 70 - 99]     NORMAL
+  ALT                         : 18     U/L        [Ref: 7 - 56]      NORMAL
+  AST                         : 22     U/L        [Ref: 10 - 40]     NORMAL
+  Serum Creatinine            : 0.80   mg/dL      [Ref: 0.6 - 1.1]   NORMAL
+
+RECOMMENDATION:
+  High-risk ABCDE dermoscopic features; urgent excisional biopsy advised.
+========================================================================

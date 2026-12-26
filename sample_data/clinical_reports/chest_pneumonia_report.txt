@@ -1,0 +1,28 @@
+========================================================================
+                DE-IDENTIFIED CLINICAL LABORATORY REPORT
+========================================================================
+Patient ID : PT-CXR-8021             Age / Sex : 45 / Male
+Department : Emergency / Pulmonology
+Chief Complaint: 4-day fever (39.1 C), productive cough, pleuritic pain
+Vitals     : BP 128/82 mmHg | HR 104 bpm | Temp 39.1 C | SpO2 93%
+------------------------------------------------------------------------
+COMPLETE BLOOD COUNT (CBC):
+  WBC (White Blood Cells)     : 14.8   x10^3/uL   [Ref: 4.0 - 11.0]  HIGH
+  RBC (Red Blood Cells)       : 4.65   x10^6/uL   [Ref: 4.2 - 5.9]   NORMAL
+  Hemoglobin                  : 14.1   g/dL       [Ref: 12.0 - 17.5] NORMAL
+  Hematocrit                  : 42.8   %          [Ref: 36.0 - 50.0] NORMAL
+  Platelets                   : 285    x10^3/uL   [Ref: 150 - 450]   NORMAL
+
+INFLAMMATORY & METABOLIC PANEL:
+  CRP (C-Reactive Protein)    : 28.4   mg/L       [Ref: 0.0 - 3.0]   CRITICAL
+  ESR (Sedimentation Rate)    : 42     mm/hr      [Ref: 0 - 20]      HIGH
+  Fasting Glucose             : 92     mg/dL      [Ref: 70 - 99]     NORMAL
+  Serum Creatinine            : 0.95   mg/dL      [Ref: 0.6 - 1.3]   NORMAL
+  BUN                         : 14     mg/dL      [Ref: 7 - 20]      NORMAL
+  Sodium                      : 139    mEq/L      [Ref: 135 - 145]   NORMAL
+  Potassium                   : 4.1    mEq/L      [Ref: 3.5 - 5.2]   NORMAL
+
+IMPRESSION:
+  Leukocytosis and marked CRP elevation consistent with acute bacterial
+  pulmonary infection. Correlate with PA Chest Radiograph.
+========================================================================

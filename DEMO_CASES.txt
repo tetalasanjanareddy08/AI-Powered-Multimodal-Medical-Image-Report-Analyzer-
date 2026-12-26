@@ -1,0 +1,136 @@
+======================================================================
+DEMO CASE REFERENCE - copy/paste content during presentation
+======================================================================
+
+######################################################################
+CASE: Case 1: 45M - Acute Productive Cough & High Fever (Pneumonia)
+######################################################################
+
+MODALITY: chest_xray
+
+PATIENT INFO:
+  age: 45
+  gender: Male
+  patient_id: SYN-PT-8021 (De-identified)
+  chief_complaint: 4-day history of worsening fever (39.1°C), productive cough with purulent sputum, and right-sided pleuritic chest pain.
+  vitals: BP: 128/82 mmHg | HR: 104 bpm | Temp: 39.1°C | SpO2: 93% on room air
+
+LAB REPORT TEXT (paste into app):
+----------------------------------------------------------------------
+================================================================================
+                    DE-IDENTIFIED CLINICAL LABORATORY REPORT
+================================================================================
+Patient ID: SYN-PT-8021                 Age: 45       Gender: M
+Attending: Dr. S. Patel, MD             Date: Synthetic / Educational Record
+Department: Emergency Medicine / Pulmonology
+--------------------------------------------------------------------------------
+COMPLETE BLOOD COUNT (CBC) WITH DIFFERENTIAL:
+WBC (White Blood Cells)       : 14.8   x10^3/uL     [Ref: 4.0 - 11.0]  --> HIGH
+RBC (Red Blood Cells)         : 4.65   x10^6/uL     [Ref: 4.2 - 5.9]   --> NORMAL
+Hemoglobin                    : 14.1   g/dL         [Ref: 12.0 - 17.5] --> NORMAL
+Hematocrit                    : 42.8   %            [Ref: 36.0 - 50.0] --> NORMAL
+Platelets                     : 285    x10^3/uL     [Ref: 150 - 450]   --> NORMAL
+
+INFLAMMATORY & METABOLIC BIOMARKERS:
+CRP (C-Reactive Protein)      : 28.4   mg/L         [Ref: 0.0 - 3.0]   --> CRITICAL HIGH
+ESR (Sedimentation Rate)      : 42     mm/hr        [Ref: 0 - 20]      --> HIGH
+Fasting Glucose               : 92     mg/dL        [Ref: 70 - 99]     --> NORMAL
+Serum Creatinine              : 0.95   mg/dL        [Ref: 0.6 - 1.3]   --> NORMAL
+BUN                           : 14     mg/dL        [Ref: 7 - 20]      --> NORMAL
+Sodium                        : 139    mEq/L        [Ref: 135 - 145]   --> NORMAL
+Potassium                     : 4.1    mEq/L        [Ref: 3.5 - 5.2]   --> NORMAL
+
+CLINICAL IMPRESSION:
+Marked leukocytosis with neutrophilic predominance and significantly elevated CRP.
+Strong biochemical evidence of active acute bacterial pulmonary infection.
+================================================================================
+----------------------------------------------------------------------
+
+######################################################################
+CASE: Case 2: 64F - Exertional Dyspnea & Bilateral Leg Edema (Cardiomegaly / CHF)
+######################################################################
+
+MODALITY: chest_xray
+
+PATIENT INFO:
+  age: 64
+  gender: Female
+  patient_id: SYN-PT-9104 (De-identified)
+  chief_complaint: Progressive shortness of breath on exertion, orthopnea requiring 3 pillows, and 2+ bilateral pitting pedal edema.
+  vitals: BP: 158/94 mmHg | HR: 88 bpm | Temp: 36.8°C | SpO2: 94% on room air
+
+LAB REPORT TEXT (paste into app):
+----------------------------------------------------------------------
+================================================================================
+                    DE-IDENTIFIED CLINICAL LABORATORY REPORT
+================================================================================
+Patient ID: SYN-PT-9104                 Age: 64       Gender: F
+Attending: Dr. R. Gomez, MD             Date: Synthetic / Educational Record
+Department: Cardiology & Internal Medicine
+--------------------------------------------------------------------------------
+CARDIAC & COMPREHENSIVE METABOLIC PANEL:
+Troponin I                    : 0.08   ng/mL        [Ref: 0.0 - 0.04]  --> HIGH
+Total Cholesterol             : 235    mg/dL        [Ref: 100 - 200]   --> HIGH
+LDL Cholesterol               : 148    mg/dL        [Ref: 0 - 100]     --> HIGH
+HDL Cholesterol               : 42     mg/dL        [Ref: 40 - 60]     --> NORMAL
+Triglycerides                 : 195    mg/dL        [Ref: 0 - 150]     --> HIGH
+
+RENAL & ELECTROLYTE PROFILE:
+Serum Creatinine              : 1.48   mg/dL        [Ref: 0.6 - 1.3]   --> HIGH
+BUN                           : 26     mg/dL        [Ref: 7 - 20]      --> HIGH
+eGFR                          : 48     mL/min/1.73m2[Ref: 60 - 120]    --> LOW (Stage 3a)
+Sodium                        : 133    mEq/L        [Ref: 135 - 145]   --> LOW
+Potassium                     : 4.8    mEq/L        [Ref: 3.5 - 5.2]   --> NORMAL
+WBC                           : 6.8    x10^3/uL     [Ref: 4.0 - 11.0]  --> NORMAL
+Hemoglobin                    : 11.8   g/dL         [Ref: 12.0 - 17.5] --> LOW
+
+CLINICAL IMPRESSION:
+Subtle troponin leakage consistent with myocardial wall stretch/ischemia.
+Cardiorenal syndrome secondary to decompensated ventricular strain.
+================================================================================
+----------------------------------------------------------------------
+
+######################################################################
+CASE: Case 3: 38F - Asymmetric Pigmented Skin Mole (Melanoma Suspicion)
+######################################################################
+
+MODALITY: skin_dermoscopy
+
+PATIENT INFO:
+  age: 38
+  gender: Female
+  patient_id: SYN-PT-4519 (De-identified)
+  chief_complaint: Noticed an irregularly shaped dark mole on upper back that has enlarged over the past 3 months.
+  vitals: BP: 118/76 mmHg | HR: 72 bpm | Temp: 36.6°C | SpO2: 99%
+
+LAB REPORT TEXT (paste into app):
+----------------------------------------------------------------------
+================================================================================
+                    DE-IDENTIFIED DERMATOPATHOLOGY & LAB RECORD
+================================================================================
+Patient ID: SYN-PT-4519                 Age: 38       Gender: F
+Attending: Dr. L. Chen, MD              Date: Synthetic / Educational Record
+Department: Dermatology & Cutaneous Oncology
+--------------------------------------------------------------------------------
+DERMOSCOPIC CLINICAL OBSERVATIONS:
+- Lesion Location: Upper posterior thoracic wall (Left subscapular region)
+- Clinical ABCD Criteria:
+  * A - Asymmetry: High (Biaxial asymmetry present)
+  * B - Border: Irregular, scalloped and notched margins
+  * C - Color: Multi-pigmented (tan, dark brown, focal black, slate-gray)
+  * D - Diameter: ~7.2 mm major axis
+  * E - Evolution: Documented rapid size progression by patient
+
+BASELINE ROUTINE LABS:
+WBC                           : 5.9    x10^3/uL     [Ref: 4.0 - 11.0]  --> NORMAL
+Hemoglobin                    : 13.4   g/dL         [Ref: 12.0 - 17.5] --> NORMAL
+Platelets                     : 240    x10^3/uL     [Ref: 150 - 450]   --> NORMAL
+Fasting Glucose               : 88     mg/dL        [Ref: 70 - 99]     --> NORMAL
+ALT                           : 18     U/L          [Ref: 7 - 56]      --> NORMAL
+AST                           : 22     U/L          [Ref: 10 - 40]     --> NORMAL
+Serum Creatinine              : 0.8    mg/dL        [Ref: 0.6 - 1.3]   --> NORMAL
+
+CLINICAL RECOMMENDATION:
+Urgent excisional biopsy with 2mm clinical margins for definitive histopathological staging.
+================================================================================
+----------------------------------------------------------------------

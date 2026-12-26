@@ -1,0 +1,25 @@
+========================================================================
+            DE-IDENTIFIED DERMATOPATHOLOGY & LAB RECORD
+========================================================================
+Patient ID : PT-SKN-2210             Age / Sex : 29 / Male
+Department : General Dermatology
+Chief Complaint: Routine skin check for stable pigmented nevus on forearm
+Vitals     : BP 116/74 mmHg | HR 68 bpm | Temp 36.7 C | SpO2 99%
+------------------------------------------------------------------------
+DERMOSCOPIC CLINICAL OBSERVATIONS:
+  - Location : Right ventral forearm
+  - Asymmetry: Symmetric along both axes
+  - Border   : Smooth, regular, well-circumscribed
+  - Color    : Uniform medium brown pigment network
+  - Diameter : 4.0 mm; no change over 24 months
+
+BASELINE LABORATORY PANEL:
+  WBC                         : 6.2    x10^3/uL   [Ref: 4.0 - 11.0]  NORMAL
+  Hemoglobin                  : 14.9   g/dL       [Ref: 13.5 - 17.5] NORMAL
+  Platelets                   : 225    x10^3/uL   [Ref: 150 - 450]   NORMAL
+  Fasting Glucose             : 85     mg/dL      [Ref: 70 - 99]     NORMAL
+  Serum Creatinine            : 0.95   mg/dL      [Ref: 0.7 - 1.3]   NORMAL
+
+RECOMMENDATION:
+  Benign melanocytic nevus pattern. Routine annual skin surveillance.
+========================================================================

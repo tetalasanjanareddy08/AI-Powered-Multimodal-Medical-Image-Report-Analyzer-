@@ -1,0 +1,63 @@
+[
+  {
+    "file": "cardiomegaly_00000001_000.png",
+    "nih_labels": [
+      "Cardiomegaly"
+    ]
+  },
+  {
+    "file": "effusion_00000001_002.png",
+    "nih_labels": [
+      "Cardiomegaly",
+      "Effusion"
+    ]
+  },
+  {
+    "file": "infiltration_00000003_003.png",
+    "nih_labels": [
+      "Hernia",
+      "Infiltration"
+    ]
+  },
+  {
+    "file": "mass_00000004_000.png",
+    "nih_labels": [
+      "Mass",
+      "Nodule"
+    ]
+  },
+  {
+    "file": "nodule_00000004_000.png",
+    "nih_labels": [
+      "Mass",
+      "Nodule"
+    ]
+  },
+  {
+    "file": "atelectasis_00000011_006.png",
+    "nih_labels": [
+      "Atelectasis"
+    ]
+  },
+  {
+    "file": "pneumothorax_00000013_001.png",
+    "nih_labels": [
+      "Emphysema",
+      "Pneumothorax"
+    ]
+  },
+  {
+    "file": "pneumonia_00000013_010.png",
+    "nih_labels": [
+      "Effusion",
+      "Pneumonia",
+      "Pneumothorax"
+    ]
+  },
+  {
+    "file": "normal_00000002_000.png",
+    "nih_labels": [
+      "No Finding"
+    ]
+  }
+]
